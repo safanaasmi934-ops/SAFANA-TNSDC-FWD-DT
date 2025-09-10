@@ -1,0 +1,175 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  min-height: 100vh;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 50px 20px;
+  background: rgba(0,0,0,0.3);
+}
+header h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+  animation: zoomIn 2s ease-in-out;
+}
+header p {
+  font-size: 1.2em;
+  color: #ffd700;
+  animation: fadeIn 3s ease-in-out;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  background: rgba(0,0,0,0.2);
+  padding: 15px 0;
+  gap: 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #ffd700;
+  transform: scale(1.2);
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+section h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #ffeb3b;
+  animation: slideIn 1.5s ease-in-out;
+}
+section p {
+  font-size: 1.1em;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+}
+
+/* Cards */
+.projects, .skills, .education {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+}
+.project-card, .skill-card, .edu-card {
+  background: rgba(255,255,255,0.1);
+  border-radius: 15px;
+  padding: 20px;
+  width: 260px;
+  transition: 0.3s;
+  cursor: pointer;
+  animation: fadeUp 1.5s ease-in-out;
+}
+.project-card:hover, .skill-card:hover, .edu-card:hover {
+  transform: scale(1.08);
+  background: rgba(255,255,255,0.25);
+  box-shadow: 0 0 15px #ffd700;
+}
+.project-card h3, .skill-card h3, .edu-card h3 {
+  margin-bottom: 10px;
+  color: #ff5722;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 15px;
+  color: #fff;
+  background: #ff4081;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #ffeb3b;
+  color: #000;
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: rgba(0,0,0,0.3);
+  color: #ffd700;
+  font-weight: bold;
+}
+
+/* Scroll to Top Button */
+#topBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 100;
+  background: #ff4081;
+  color: #fff;
+  border: none;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  display: none;
+  transition: 0.3s;
+}
+#topBtn:hover {
+  background: #ffd700;
+  color: #000;
+  transform: scale(1.1);
+}
+
+/* Animations */
+@keyframes zoomIn {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideIn {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes fadeUp {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Zoom Effect */
+.zoom-effect {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 1s ease;
+}
+.zoom-visible {
+  opacity: 1;
+  transform: scale(1);
+}
